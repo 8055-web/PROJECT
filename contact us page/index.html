@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Navbar</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="Company Logo" />
+    </div>
+
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Products</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <a href="#" class="btns">Get in Touch</a>
+
+    <div class="menu-toggle" id="menu-toggle">
+      ☰
+    </div>
+  </header>
+
+  <!-- contact-section -->
+  <section class="contact-section">
+    <h2 class="contact-title">Get in Touch</h2>
+
+    <div class="contact-container">
+      <!-- Left: Form -->
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Your name" pattern="[A-Za-z\s]+" title="Please enter alphabets only"
+            oninput="this.value = this.value.replace(/[^A-Za-z\s]/g, '')" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Your email" />
+        </div>
+
+        <div class="form-group">
+          <label for="company">Company</label>
+          <input type="text" id="company" placeholder="Your company" />
+        </div>
+
+        <div class="form-group">
+          <label for="inquiry">Inquiry Type</label>
+          <select id="inquiry">
+            <option>Select an option</option>
+            <option>General Inquiry</option>
+            <option>Partnership</option>
+            <option>Support</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Your message"></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+
+      <!-- Right: Contact Info -->
+      <div class="contact-info">
+        <div class="info-card">
+          <h3>Contact Information</h3>
+
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Headquarters</h4>
+              <p>
+                Karshipla Tower, 42 Pharmaceutical Avenue<br />
+                Mumbai 400001, Maharashtra, India
+              </p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 22 4567 8900<br />+91 22 4567 8901</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p>
+                info@karshipla.com<br />
+                partnerships@karshipla.com
+              </p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <h4>Business Hours</h4>
+              <p>
+                Monday - Friday: 9:00 AM – 6:00 PM<br />
+                Saturday: 9:00 AM – 1:00 PM
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-card">
+          <h3>Connect With Us</h3>
+          <div class="social-icon">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- Left Section -->
+      <div class="footer-about">
+        <h2 class="logo">Karshipla</h2>
+        <p>
+          Your trusted partner in global pharmaceutical supply with over
+          40 years of experience in manufacturing and exporting quality medicines.
+        </p>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Middle Section -->
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Global Presence</a></li>
+          <li><a href="#">Manufacturing</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Right Section -->
+      <div class="footer-contact">
+        <h3>Contact Information</h3>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> 123 Pharmaceutical Avenue, <br>Chennai - 600001, Tamil Nadu,
+            <br>India
+          </li>
+          <li><i class="fa-solid fa-phone"></i> +91 44 2345 6789</li>
+          <li><i class="fa-solid fa-envelope"></i> exports@karshipla.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr />
+
+    <div class="footer-bottom">
+      <p>© 2025 Karshipla Healthcare LLP. All rights reserved.</p>
+      <div class="bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
